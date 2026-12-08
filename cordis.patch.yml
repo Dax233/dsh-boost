@@ -1,0 +1,6 @@
+# dsh-plugin-boost bundle patch: one host row (R5 scheme A, stage 2.6).
+# apply() installs skills/boost/SKILL.md at startup and registers the
+# agent/pre-step native /boost skill-gesture gate (startedBy='skill-gesture')
+# plus the Q4 skill-body fallback notice.
+# There is no host slash command, no client half, no service, no pane-tab.
+- insert: [{ id: dsh-plugin-boost, name: '@dsh-agy/dsh-plugin-boost' }]

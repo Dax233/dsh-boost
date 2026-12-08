@@ -1,0 +1,35 @@
+{
+  "name": "@dsh-agy/dsh-plugin-boost",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Native /boost skill-gesture companion: installs the boost skill at apply and records the pre-step gate; no host command, no client, no server",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dax233/dsh-boost.git"
+  },
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./skills/*": "./skills/*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.2-rc.3"
+  },
+  "files": [
+    "lib/",
+    "skills/",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ]
+}
