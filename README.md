@@ -40,6 +40,6 @@ dsh plugin --profile desktop remove @dsh-agy/dsh-plugin-boost
 
 ## 兼容性与许可
 
-- **DSH**：`>= 0.2.2-rc.3`（已在 `0.2.2-rc.5` 桌面端实测通过）
+- **DSH**：`>= 0.2.2-rc.3`（已在 `0.2.2-rc.5` 与 **`0.3.0-rc.1`** 桌面端实测通过；0.3.0 的 `window.__ModuleLoader__.load` 客户端契约、`sidebar.right.*` slot 与工具注册表未变）
 - **Node.js**：`>= 20`（零外部运行时依赖）
 - **License**：[MIT](./LICENSE)
